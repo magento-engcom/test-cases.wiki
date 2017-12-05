@@ -1,0 +1,1 @@
+As a Merchant I would like to have ElasticSearch full text search for Catalog Search
